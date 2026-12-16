@@ -1,0 +1,163 @@
+{
+  "title": "InterData",
+  "tree": [
+    {
+      "id": "0",
+      "title": "Update Log",
+      "parentId": null,
+      "order": -1,
+      "level": 0,
+      "markdownId": "update-log"
+    },
+    {
+      "id": "1",
+      "title": "Introduction",
+      "parentId": null,
+      "order": 0,
+      "level": 0,
+      "markdownId": "intro"
+    },
+    {
+      "id": "2",
+      "title": "Installation & Quick Start",
+      "parentId": null,
+      "order": 1,
+      "level": 0,
+      "markdownId": "install"
+    },
+    {
+      "id": "3",
+      "title": "Features",
+      "parentId": null,
+      "order": 2,
+      "level": 0,
+      "markdownId": "features"
+    },
+    {
+      "id": "4",
+      "title": "Commands",
+      "parentId": null,
+      "order": 3,
+      "level": 0,
+      "markdownId": "commands"
+    },
+    {
+      "id": "5",
+      "title": "Permissions",
+      "parentId": null,
+      "order": 4,
+      "level": 0,
+      "markdownId": "perms"
+    },
+    {
+      "id": "6",
+      "title": "Global Configuration",
+      "parentId": null,
+      "order": 5,
+      "level": 0,
+      "markdownId": "global-config"
+    },
+    {
+      "id": "7",
+      "title": "Variable Types & Expiration",
+      "parentId": null,
+      "order": 6,
+      "level": 0,
+      "markdownId": "types"
+    },
+    {
+      "id": "8",
+      "title": "Placeholders",
+      "parentId": null,
+      "order": 7,
+      "level": 0,
+      "markdownId": "placeholders"
+    },
+    {
+      "id": "9",
+      "title": "Scripting & Advanced Usage",
+      "parentId": null,
+      "order": 8,
+      "level": 0,
+      "markdownId": "scripting"
+    },
+    {
+      "id": "javascript",
+      "title": "InterMenu & JavaScript",
+      "parentId": "9",
+      "order": 0,
+      "level": 1,
+      "markdownId": "javascript"
+    },
+    {
+      "id": "10",
+      "title": "FAQ",
+      "parentId": null,
+      "order": 9,
+      "level": 0,
+      "markdownId": "faq"
+    },
+    {
+      "id": "11",
+      "title": "API",
+      "parentId": null,
+      "order": 10,
+      "level": 0,
+      "markdownId": "api"
+    }
+  ],
+  "documents": {
+    "update-log": {
+      "id": "update-log",
+      "title": "Update Log"
+    },
+    "intro": {
+      "id": "intro",
+      "title": "Introduction"
+    },
+    "install": {
+      "id": "install",
+      "title": "Installation & Quick Start"
+    },
+    "features": {
+      "id": "features",
+      "title": "Features"
+    },
+    "commands": {
+      "id": "commands",
+      "title": "Commands"
+    },
+    "perms": {
+      "id": "perms",
+      "title": "Permissions"
+    },
+    "global-config": {
+      "id": "global-config",
+      "title": "Global Configuration"
+    },
+    "types": {
+      "id": "types",
+      "title": "Variable Types & Expiration"
+    },
+    "placeholders": {
+      "id": "placeholders",
+      "title": "Placeholders"
+    },
+    "scripting": {
+      "id": "scripting",
+      "title": "Scripting & Advanced Usage"
+    },
+    "javascript": {
+      "id": "javascript",
+      "title": "InterMenu & JavaScript"
+    },
+    "faq": {
+      "id": "faq",
+      "title": "FAQ"
+    },
+    "api": {
+      "id": "api",
+      "title": "API"
+    }
+  }
+}

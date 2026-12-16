@@ -1,0 +1,163 @@
+{
+  "title": "InterData",
+  "tree": [
+    {
+      "id": "0",
+      "title": "更新日志",
+      "parentId": null,
+      "order": -1,
+      "level": 0,
+      "markdownId": "update-log"
+    },
+    {
+      "id": "1",
+      "title": "简介",
+      "parentId": null,
+      "order": 0,
+      "level": 0,
+      "markdownId": "intro"
+    },
+    {
+      "id": "2",
+      "title": "安装与快速开始",
+      "parentId": null,
+      "order": 1,
+      "level": 0,
+      "markdownId": "install"
+    },
+    {
+      "id": "3",
+      "title": "功能特性",
+      "parentId": null,
+      "order": 2,
+      "level": 0,
+      "markdownId": "features"
+    },
+    {
+      "id": "4",
+      "title": "命令",
+      "parentId": null,
+      "order": 3,
+      "level": 0,
+      "markdownId": "commands"
+    },
+    {
+      "id": "5",
+      "title": "权限",
+      "parentId": null,
+      "order": 4,
+      "level": 0,
+      "markdownId": "perms"
+    },
+    {
+      "id": "6",
+      "title": "全局配置",
+      "parentId": null,
+      "order": 5,
+      "level": 0,
+      "markdownId": "global-config"
+    },
+    {
+      "id": "7",
+      "title": "变量类型与有效期",
+      "parentId": null,
+      "order": 6,
+      "level": 0,
+      "markdownId": "types"
+    },
+    {
+      "id": "8",
+      "title": "占位符",
+      "parentId": null,
+      "order": 7,
+      "level": 0,
+      "markdownId": "placeholders"
+    },
+    {
+      "id": "9",
+      "title": "脚本与高级用法",
+      "parentId": null,
+      "order": 8,
+      "level": 0,
+      "markdownId": "scripting"
+    },
+    {
+      "id": "javascript",
+      "title": "InterMenu 与 JavaScript",
+      "parentId": "9",
+      "order": 0,
+      "level": 1,
+      "markdownId": "javascript"
+    },
+    {
+      "id": "10",
+      "title": "常见问题",
+      "parentId": null,
+      "order": 9,
+      "level": 0,
+      "markdownId": "faq"
+    },
+    {
+      "id": "11",
+      "title": "API",
+      "parentId": null,
+      "order": 10,
+      "level": 0,
+      "markdownId": "api"
+    }
+  ],
+  "documents": {
+    "update-log": {
+      "id": "update-log",
+      "title": "更新日志"
+    },
+    "intro": {
+      "id": "intro",
+      "title": "简介"
+    },
+    "install": {
+      "id": "install",
+      "title": "安装与快速开始"
+    },
+    "features": {
+      "id": "features",
+      "title": "功能特性"
+    },
+    "commands": {
+      "id": "commands",
+      "title": "命令"
+    },
+    "perms": {
+      "id": "perms",
+      "title": "权限"
+    },
+    "global-config": {
+      "id": "global-config",
+      "title": "全局配置"
+    },
+    "types": {
+      "id": "types",
+      "title": "变量类型与有效期"
+    },
+    "placeholders": {
+      "id": "placeholders",
+      "title": "占位符"
+    },
+    "scripting": {
+      "id": "scripting",
+      "title": "脚本与高级用法"
+    },
+    "javascript": {
+      "id": "javascript",
+      "title": "InterMenu 与 JavaScript"
+    },
+    "faq": {
+      "id": "faq",
+      "title": "常见问题"
+    },
+    "api": {
+      "id": "api",
+      "title": "API"
+    }
+  }
+}

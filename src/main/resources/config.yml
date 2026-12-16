@@ -1,0 +1,23 @@
+# 每个子服使用独立且稳定的标识。修改后重启。
+server-id: lobby-1
+cache-seconds: 15
+# 允许通过 PlaceholderAPI 公开的完整键，格式为 作用域/键名
+public-keys:
+  - player/points
+  - global/event.enabled
+  - server/level
+
+storage: sqlite
+mysql:
+  url: 'jdbc:mysql://127.0.0.1:3306/interdata?connectTimeout=3000&socketTimeout=5000'
+  user: interdata
+  password: ''
+
+# 仅共享 MySQL 时启用。测试与生产使用不同频道。
+redis:
+  enabled: false
+  host: 127.0.0.1
+  port: 6379
+  user: ''
+  password: ''
+  channel: interdata:main:invalidate

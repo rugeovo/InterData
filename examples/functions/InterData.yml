@@ -1,0 +1,10 @@
+# 可选。放入 InterMenu/functions/，然后使用 utils.idata()。
+functions: |-
+  function idata(scope) {
+      switch (scope || "player") {
+          case "player": return menu.runKether("idata-api player")
+          case "global": return menu.runKether("idata-api global")
+          case "server": return menu.runKether("idata-api server")
+          default: throw new Error("Unknown InterData scope")
+      }
+  }

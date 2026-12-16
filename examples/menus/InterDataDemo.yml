@@ -1,0 +1,39 @@
+# 依赖 examples/functions/InterData.yml。只操作当前玩家的 demo.clicks。
+title: "&8InterData · 持久计数器"
+layout:
+  - "#########"
+  - "####A####"
+  - "#########"
+events:
+  open: |-
+    idata create player demo.clicks integer 0
+icons:
+  "#":
+    display:
+      material: black_stained_glass_pane
+      name: " "
+      hideTooltip: true
+  A:
+    display:
+      material: emerald
+      name: "&a累计点击 &f{kether:idata peek player demo.clicks}"
+      lore:
+        - "&7左键 &f使用 JS 增加 1"
+        - "&7右键 &f使用 Kether 增加 5"
+        - "&8关闭后再打开，计数仍会保留"
+    actions:
+      left: |-
+        menu-js """
+          var d = utils.idata()
+          d.done(d.add("demo.clicks", "1"), function(value, error) {
+              if (!player.isOnline()) return
+              if (error != null) {
+                  player.sendMessage("计数更新失败，请稍后查看")
+                  return
+              }
+              if (player.getOpenInventory().getTopInventory().equals(inventory)) menu.update("A")
+          })
+        """
+      right: |-
+        idata add player demo.clicks 5
+        menu update A
