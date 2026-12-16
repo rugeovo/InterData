@@ -6,7 +6,7 @@ order: 7
 
 # 占位符
 
-安装 PlaceholderAPI 后，在支持它的计分板或菜单中填写以下变量。
+安装 PlaceholderAPI 后，在支持它的计分板或 [InterMenu 菜单](intermenu/zh/menu-config.md)中填写以下变量（菜单联动说明见[插件联动](integrations.md)）。
 
 ```text
 %interdata_player_points|0%

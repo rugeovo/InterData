@@ -23,4 +23,4 @@ idata peek player points
 *   **Reads** · `peek` returns cached data or empty text immediately. Use `get` to wait for a database result.
 *   **Other actions** · Use `exists`, `ttl`, `sub` and `remove` as needed. List keys via the command or API.
 
-Each line illustrates an operation. A `false` result from `create` does not skip the next line. Branch on the result before awarding anything.
+Each line illustrates an operation. A `false` result from `create` does not skip the next line. Branch on the result before awarding anything. These actions work directly inside [InterMenu scripts](intermenu/en/scripting.md) and [BiliOneKeyReward reward scripts](bilionekeyreward/en/rewards.md); see [Plugin Integrations](integrations.md).

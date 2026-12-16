@@ -24,3 +24,4 @@ If Steve is online and has no `points` yet, the first command adds 5 to zero. Th
 *   **Administration** · Inspect or change values using [commands](commands.md).
 *   **Scoreboards** · Display cached values with [placeholders](placeholders.md).
 *   **Quests and rewards** · Wait for the write result in [Kether](scripting.md) or the [API](api.md) before continuing.
+*   **Menus & integrations** · Display and update variables inside [InterMenu](intermenu/en/intro.md) and combine with companion plugins; see [Plugin Integrations](integrations.md).

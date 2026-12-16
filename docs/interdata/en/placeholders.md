@@ -6,7 +6,7 @@ order: 7
 
 # Placeholders
 
-Install PlaceholderAPI and use these variables in a compatible scoreboard or menu.
+Install PlaceholderAPI and use these variables in a compatible scoreboard or [InterMenu](intermenu/en/menu-config.md) (see [Plugin Integrations](integrations.md)).
 
 ```text
 %interdata_player_points|0%

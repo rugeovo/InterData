@@ -6,7 +6,7 @@ order: 0
 
 # InterMenu 与 JavaScript
 
-在 InterMenu 的 `menu-js` 中可以直接获取当前玩家的变量对象。
+在 [InterMenu](intermenu/zh/scripting.md) 的 `menu-js` 中可以直接获取当前玩家的变量对象。
 
 ```js
 var d = menu.runKether("idata-api player")
@@ -24,6 +24,6 @@ d.done(d.add("points", "5"), function(value, error) {
 
 ## 可选的全局函数
 
-将项目的 `examples/functions/InterData.yml` 放入 `plugins/InterMenu/functions/`，加载后可将第一行换成 `var d = utils.idata()`。另外两个范围用 `utils.idata("global")` 和 `utils.idata("server")`。
+将项目的 `examples/functions/InterData.yml` 放入 `plugins/InterMenu/functions/`（见 [InterMenu 全局函数](intermenu/zh/scripting-functions.md)），加载后可将第一行换成 `var d = utils.idata()`。另外两个范围用 `utils.idata("global")` 和 `utils.idata("server")`。
 
 保存对象列表时传入 `JSON.stringify(records)`，读取成功后用 `JSON.parse(String(value))` 还原。先检查错误和空值。

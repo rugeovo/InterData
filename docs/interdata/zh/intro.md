@@ -24,3 +24,4 @@ order: 0
 *   **服主调试**　用[命令](commands.md)直接检查或修改变量。
 *   **计分板展示**　用[占位符](placeholders.md)读取本服缓存。
 *   **任务与奖励**　用 [Kether](scripting.md) 或 [API](api.md) 等待写入结果，再决定下一步。
+*   **菜单与生态联动**　通过 [InterMenu](intermenu/zh/intro.md) 展示和读写变量，并配合其他配套插件使用，详见[插件联动](integrations.md)。

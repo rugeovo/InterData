@@ -90,10 +90,18 @@
       "markdownId": "javascript"
     },
     {
+      "id": "integrations",
+      "title": "Plugin Integrations",
+      "parentId": null,
+      "order": 9,
+      "level": 0,
+      "markdownId": "integrations"
+    },
+    {
       "id": "10",
       "title": "FAQ",
       "parentId": null,
-      "order": 9,
+      "order": 10,
       "level": 0,
       "markdownId": "faq"
     },
@@ -101,7 +109,7 @@
       "id": "11",
       "title": "API",
       "parentId": null,
-      "order": 10,
+      "order": 11,
       "level": 0,
       "markdownId": "api"
     }
@@ -150,6 +158,10 @@
     "javascript": {
       "id": "javascript",
       "title": "InterMenu & JavaScript"
+    },
+    "integrations": {
+      "id": "integrations",
+      "title": "Plugin Integrations"
     },
     "faq": {
       "id": "faq",

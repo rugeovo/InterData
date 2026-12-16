@@ -6,7 +6,7 @@ order: 0
 
 # InterMenu & JavaScript
 
-In InterMenu's `menu-js`, request the current player's variables directly.
+In [InterMenu](intermenu/en/scripting.md)'s `menu-js`, request the current player's variables directly.
 
 ```js
 var d = menu.runKether("idata-api player")
@@ -24,6 +24,6 @@ Use `runKether` here to obtain the object synchronously. Read the new balance in
 
 ## Optional helper
 
-Install `examples/functions/InterData.yml` in `plugins/InterMenu/functions/`. Once loaded, replace the first line with `var d = utils.idata()`. Use `utils.idata("global")` or `utils.idata("server")` for other scopes.
+Install `examples/functions/InterData.yml` in `plugins/InterMenu/functions/` (see [InterMenu Global Functions](intermenu/en/scripting-functions.md)). Once loaded, replace the first line with `var d = utils.idata()`. Use `utils.idata("global")` or `utils.idata("server")` for other scopes.
 
 Pass `JSON.stringify(records)` when saving an object list. Check for errors and null values before decoding the result with `JSON.parse(String(value))`.
