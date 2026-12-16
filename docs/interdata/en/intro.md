@@ -6,6 +6,8 @@ order: 0
 
 # Introduction
 
+![InterData Poster](../poster.png)
+
 **InterData** stores variables for your Minecraft server. Track each player's points, share an event switch across a network or store a separate level for each server.
 
 ## A first example
